@@ -71,3 +71,6 @@ a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .pd[open] summary::after{content:"−"}
 .pd .detail{padding-bottom:18px}
 .lock{min-height:60vh;display:grid;place-items:center;color:var(--mute);text-align:center;padding:24px}
+/* 상단 한 줄 소개 */
+.doc > h4:first-child{font-size:1.4rem;line-height:1.45;font-weight:700;margin:.2rem 0 .8rem;letter-spacing:-.01em}
+.doc > h4:first-child + p{font-size:1.02rem;line-height:1.8}
