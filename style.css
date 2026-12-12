@@ -90,3 +90,10 @@ a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .doc > h4:not(:first-child):not(.big){margin-top:1.6rem;padding:.6rem .9rem;background:#f2f5f7;border-left:4px solid #2f6f6a;border-radius:8px}
 /* 소분류(프로젝트) */
 .proj > h4:first-child,.proj > h5:first-child{color:#1f4f4b}
+/* 핵심 성과: 제목 + 설명 카드 (2열) */
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.cols + .cols{margin-top:0}
+.col{border:1px solid #e3e6ea;border-radius:12px;padding:16px 18px;background:#fbfbfc}
+.col h4.big{white-space:normal;font-size:1.12rem;line-height:1.4;margin:0 0 .4rem;color:#1f4f4b}
+.col p{margin:0;line-height:1.7}
+@media (max-width:640px){.cols{grid-template-columns:1fr}}
