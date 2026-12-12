@@ -79,3 +79,14 @@ a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .proj{border:1px solid #e3e6ea;border-radius:12px;padding:18px 22px 10px;margin:16px 0;background:#fbfbfc}
 .proj > h4:first-child,.proj > h5:first-child{margin-top:0;font-size:1.08rem}
 .proj > :first-child + p{margin-top:.2rem}
+
+/* 숫자 칸 정렬: 숫자는 한 줄, 설명은 위쪽 정렬 */
+.cols{align-items:start}
+.col h4.big{white-space:nowrap;font-size:clamp(1.6rem,2.8vw,2.3rem);line-height:1.15;margin-bottom:.35rem}
+.col p{margin-top:0}
+/* 대분류(##) */
+.doc > h3{font-size:1.28rem;margin-top:2.4rem;padding-bottom:.45rem;border-bottom:2px solid #dfe3e8}
+/* 중분류(회사, ###) */
+.doc > h4:not(:first-child):not(.big){margin-top:1.6rem;padding:.6rem .9rem;background:#f2f5f7;border-left:4px solid #2f6f6a;border-radius:8px}
+/* 소분류(프로젝트) */
+.proj > h4:first-child,.proj > h5:first-child{color:#1f4f4b}
