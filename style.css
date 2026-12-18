@@ -98,7 +98,8 @@ a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .col p{margin:0;line-height:1.7}
 @media (max-width:640px){.cols{grid-template-columns:1fr}}
 
-/* 핵심 성과 3개일 때 한 줄 3칸, 높이 동일 */
-.cols:has(> .col:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}
-.cols{align-items:stretch}
-@media (max-width:640px){.cols:has(> .col:nth-child(3)){grid-template-columns:1fr}}
+/* 핵심 성과 카드: 개수별 배치, 모든 카드 같은 크기 */
+.cols{grid-auto-rows:1fr;align-items:stretch}
+.cols.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cols.n4{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:640px){.cols.n3,.cols.n4{grid-template-columns:1fr;grid-auto-rows:auto}}
