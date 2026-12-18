@@ -97,3 +97,8 @@ a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .col h4.big{white-space:normal;font-size:1.12rem;line-height:1.4;margin:0 0 .4rem;color:#1f4f4b}
 .col p{margin:0;line-height:1.7}
 @media (max-width:640px){.cols{grid-template-columns:1fr}}
+
+/* 핵심 성과 3개일 때 한 줄 3칸, 높이 동일 */
+.cols:has(> .col:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}
+.cols{align-items:stretch}
+@media (max-width:640px){.cols:has(> .col:nth-child(3)){grid-template-columns:1fr}}
