@@ -103,3 +103,5 @@ a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .cols.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .cols.n4{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (max-width:640px){.cols.n3,.cols.n4{grid-template-columns:1fr;grid-auto-rows:auto}}
+
+.hero .in.hp{display:flex;align-items:center;justify-content:space-between;gap:28px}.hero .photo{width:120px;height:159px;object-fit:cover;border-radius:6px;flex:none;box-shadow:0 1px 4px rgba(0,0,0,.15)}@media(max-width:560px){.hero .photo{width:84px;height:111px}}
